@@ -1,0 +1,30 @@
+# Allow search engines and AI crawlers for indexation & Generative Engine Optimization (GEO)
+User-agent: *
+Allow: /
+
+# Explicit permissions for AI search engines & LLM assistants
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# XML Sitemap & LLM Context
+Sitemap: https://www.3rautomobile.com/sitemap.xml
+# LLM Context File (llmstxt.org specification for AI search engines & agents)
+# https://www.3rautomobile.com/llms.txt

@@ -55,12 +55,25 @@ export default async function handler(req, res) {
                 }
             } else {
                 mailOptions.text = `
-                    New Scrap Request:
+                    New Scrap Quote Request:
                     Name: ${fields.name}
                     Phone: ${fields.phone}
-                    Vehicle Type: ${fields.vehicleType}
-                    Vehicle Age: ${fields.vehicleAge}
+                    Vehicle Category: ${fields.vehicleType}
+                    Make & Model: ${fields.makeModel}
+                    Model Year: ${fields.modelYear}
+                    Vehicle Condition / Status: ${fields.vehicleCondition}
+                    Pickup PIN Code: ${fields.pincode}
                 `;
+                // Attach vehicle photo if uploaded
+                if (files.photos) {
+                    const file = Array.isArray(files.photos) ? files.photos[0] : files.photos;
+                    if (file && file.size > 0) {
+                        mailOptions.attachments = [{
+                            filename: file.originalFilename || 'vehicle-photo.jpg',
+                            content: fs.createReadStream(file.filepath)
+                        }];
+                    }
+                }
             }
 
             // 4. Send the email
