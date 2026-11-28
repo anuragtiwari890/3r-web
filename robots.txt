@@ -1,6 +1,10 @@
 # Allow search engines and AI crawlers for indexation & Generative Engine Optimization (GEO)
 User-agent: *
 Allow: /
+Disallow: /demo1/
+Disallow: /demo1
+Disallow: /index2.html
+Disallow: /index2
 
 # Explicit permissions for AI search engines & LLM assistants
 User-agent: GPTBot

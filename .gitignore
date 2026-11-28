@@ -25,3 +25,7 @@ Thumbs.db
 
 # Log files
 *.log
+
+# Draft & Prototype pages
+demo1/
+index2.html

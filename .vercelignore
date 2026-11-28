@@ -1,0 +1,21 @@
+# Vercel Ignore File
+# Prevents draft/test files and unnecessary assets from being deployed
+
+# Draft and prototype pages
+demo1/
+demo1
+index2.html
+
+# OS and temporary files
+.DS_Store
+**/.DS_Store
+Thumbs.db
+*.log
+
+# Git files
+.git
+.gitignore
+
+# Environment files
+.env.local
+.env*.local
