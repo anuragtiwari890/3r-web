@@ -140,7 +140,7 @@
     <!-- Footer -->
     <footer id="contact" class="bg-secondary text-gray-300 pt-16 pb-24 md:pb-8 border-t-[6px] border-primary">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid md:grid-cols-4 gap-8 mb-12">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
                 
                 <!-- Company Info -->
                 <div data-aos="fade-up" data-aos-delay="100">
@@ -181,25 +181,37 @@
                     </ul>
                 </div>
 
-                <!-- Contact Info -->
+                <!-- Contact & Locations -->
                 <div data-aos="fade-up" data-aos-delay="300">
-                    <h3 class="text-white font-bold text-sm mb-4 border-b border-gray-700 pb-2 inline-block">Head Office</h3>
-                    <ul class="space-y-3 text-xs">
-                        <li class="flex items-start gap-2">
+                    <h3 class="text-white font-bold text-sm mb-4 border-b border-gray-700 pb-2 inline-block">Locations &amp; Contact</h3>
+                    <div class="space-y-3 text-xs">
+                        <div class="flex items-start gap-2.5 bg-white/5 border border-white/10 rounded-lg p-3">
                             <i class="fa-solid fa-location-dot mt-0.5 text-primary flex-shrink-0"></i>
-                            <span class="leading-relaxed">5, Sai Shakti Complex, H. S. Joshi Road, Opp. Jani Maidan, Dahisar – East, Mumbai - 400 068</span>
-                        </li>
-                        <li class="flex items-center gap-2">
-                            <i class="fa-solid fa-phone text-primary"></i>
-                            <a href="tel:+919820089081" class="hover:text-white transition font-semibold">+91 98200 89081</a>
-                        </li>
-                        <li class="flex items-center gap-2">
-                            <i class="fa-solid fa-envelope text-primary"></i>
-                            <a href="mailto:info@3rautomobile.com" class="hover:text-white transition">info@3rautomobile.com</a>
-                        </li>
-                    </ul>
+                            <div>
+                                <span class="block text-[11px] font-bold uppercase tracking-wider text-white mb-0.5">Head Office</span>
+                                <span class="text-gray-300 leading-relaxed block">5, Sai Shakti Complex, H. S. Joshi Road, Opp. Jani Maidan, Dahisar – East, Mumbai - 400 068</span>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-2.5 bg-white/5 border border-white/10 rounded-lg p-3">
+                            <i class="fa-solid fa-industry mt-0.5 text-accent flex-shrink-0"></i>
+                            <div>
+                                <span class="block text-[11px] font-bold uppercase tracking-wider text-white mb-0.5">RVSF Scrapping Plant</span>
+                                <span class="text-gray-300 leading-relaxed block">Survey No. 84, At - Kude, Opp. Boat Haloli Bridge, Taluka - Palghar, Dist - Palghar, Pin - 401404</span>
+                            </div>
+                        </div>
+                        <div class="pt-1 space-y-2">
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-phone text-primary w-3.5 text-center flex-shrink-0"></i>
+                                <a href="tel:+919820089081" class="hover:text-white transition font-semibold">+91 98200 89081</a>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-envelope text-primary w-3.5 text-center flex-shrink-0"></i>
+                                <a href="mailto:info@3rautomobile.com" class="hover:text-white transition">info@3rautomobile.com</a>
+                            </div>
+                        </div>
+                    </div>
                     <!-- WhatsApp Click-to-Chat Button -->
-                    <a href="https://wa.me/919820089081?text=Hello,%20I%20am%20interested%20in%20scrapping%20my%20vehicle." target="_blank" rel="noopener noreferrer" class="inline-flex items-center mt-4 bg-[#25D366] hover:bg-[#128C7E] text-white px-4 py-2 rounded-lg font-semibold text-xs transition shadow-md">
+                    <a href="https://wa.me/919820089081?text=Hello,%20I%20am%20interested%20in%20scrapping%20my%20vehicle." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center sm:justify-start w-full sm:w-auto mt-4 bg-[#25D366] hover:bg-[#128C7E] text-white px-4 py-2.5 sm:py-2 rounded-lg font-semibold text-xs transition shadow-md">
                         <i class="fa-brands fa-whatsapp text-base mr-1.5"></i> Chat on WhatsApp
                     </a>
                 </div>
