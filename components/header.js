@@ -13,6 +13,22 @@
     const homeHref = isHome ? '#home' : '/';
     const faqHref = isHome ? '#faq' : '/#faq';
 
+    const quoteTargets = {
+        'index': '#quote-section',
+        'accidental-car-scrapping-towing': '#accidental-form',
+        'bulk-vehicle-scrapping': '#b2b-form',
+        'car-scrapping-boisar': '#boisar-form',
+        'car-scrapping-dahisar-borivali': '#dahisar-form',
+        'car-scrapping-documents-certificate-of-deposit': '#doc-enquiry',
+        'car-scrapping-mumbai': '#mumbai-form',
+        'car-scrapping-navi-mumbai': '#navi-mumbai-form',
+        'car-scrapping-palghar': '#quote-palghar',
+        'car-scrapping-panvel': '#panvel-form',
+        'car-scrapping-thane': '#thane-form',
+        'car-scrapping-vasai-virar': '#vasai-form'
+    };
+    const quoteHref = quoteTargets[pageSlug] || '/#quote-section';
+
     const serviceAreas = [
         { label: 'Palghar (Kude RVSF Plant)', href: '/car-scrapping-palghar', slug: 'car-scrapping-palghar', badge: 'Plant' },
         { label: 'Mumbai City & Suburbs', href: '/car-scrapping-mumbai', slug: 'car-scrapping-mumbai', badge: '' },
@@ -75,15 +91,78 @@
 
     const headerHTML = `
     <header class="bg-white shadow-md sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-20">
-            <!-- Brand Logo -->
-            <div class="flex-shrink-0 flex items-center">
-                <a href="${homeHref}" class="flex items-center">
-                    <img src="assets/images/3r-new-logo.png" alt="3R Automobile Logo" class="h-12 md:h-14 w-auto object-contain">
+        <!-- Desktop Top Brand & Authority Bar -->
+        <div class="hidden lg:block border-b border-gray-100 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 grid grid-cols-3 items-center gap-4">
+                <!-- Left: Emblem of India + Ministry of Road Transport & Highways -->
+                <div class="flex items-center gap-3 justify-start">
+                    <img src="assets/images/emblem-of-India.svg" alt="Emblem of India" class="h-12 w-auto flex-shrink-0 object-contain">
+                    <div class="leading-tight">
+                        <span class="block text-[11px] font-extrabold tracking-wide text-secondary uppercase">Ministry of Road Transport &amp; Highways</span>
+                        <span class="block text-[11px] font-semibold text-gray-700 mt-0.5">Government of India</span>
+                        <span class="block text-[10px] text-gray-500">(Regulatory Framework for Vehicle Scrapping)</span>
+                    </div>
+                </div>
+
+                <!-- Center: 3R Automobile Brand Logo -->
+                <div class="flex items-center justify-center">
+                    <a href="${homeHref}" class="flex items-center gap-3">
+                        <img src="assets/images/3r-new-logo.png" alt="3R Automobile Logo" class="h-12 w-auto object-contain">
+                        <div class="text-left leading-tight">
+                            <span class="block text-xl font-extrabold text-secondary tracking-tight">3R AUTOMOBILE</span>
+                            <span class="block text-[10px] font-bold text-gray-600 tracking-wider uppercase">Registered Vehicle Scrapping Facility (RVSF)</span>
+                            <span class="block text-[10px] font-extrabold text-primary tracking-wider uppercase mt-0.5">Recycle Today &bull; Drive Green Tomorrow</span>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Right: Direct Phone & WhatsApp Contact -->
+                <div class="flex items-center justify-end gap-5">
+                    <a href="tel:+919820089081" class="flex items-center gap-2.5 group">
+                        <span class="w-9 h-9 rounded-full border border-gray-200 bg-gray-50 flex items-center justify-center text-secondary group-hover:border-primary group-hover:text-primary transition">
+                            <i class="fa-solid fa-phone text-sm"></i>
+                        </span>
+                        <span class="text-left leading-tight">
+                            <span class="block text-[10px] font-semibold uppercase tracking-wider text-gray-500">Call Directly</span>
+                            <span class="block text-sm font-extrabold text-secondary group-hover:text-primary transition">+91 98200 89081</span>
+                        </span>
+                    </a>
+                    <span class="h-8 w-px bg-gray-200"></span>
+                    <a href="https://wa.me/919820089081?text=Hello%2C%20I%20am%20interested%20in%20scrapping%20my%20vehicle." target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 group">
+                        <span class="w-9 h-9 rounded-full border border-green-200 bg-green-50 flex items-center justify-center text-[#25D366] group-hover:bg-[#25D366] group-hover:text-white transition">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                        </span>
+                        <span class="text-left leading-tight">
+                            <span class="block text-[10px] font-semibold uppercase tracking-wider text-gray-500">WhatsApp</span>
+                            <span class="block text-sm font-extrabold text-primary group-hover:text-green-700 transition">Chat with Us</span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Top Authority Strip (Minimal, Single-Line) -->
+        <div class="lg:hidden bg-slate-50 border-b border-gray-100 px-3 py-1 text-center">
+            <p class="text-[9.5px] sm:text-[11px] font-bold tracking-wide text-secondary uppercase truncate">
+                <i class="fa-solid fa-shield-halved text-primary mr-1"></i>Ministry of Road Transport &amp; Highways &bull; Authorized RVSF
+            </p>
+        </div>
+
+        <!-- Navigation Menu Bar (Desktop Menu + Mobile Compact Bar) -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-14 lg:h-12 gap-2">
+            <!-- Mobile Brand Logo + Tagline (Compact & Uncrowded) -->
+            <div class="flex-shrink min-w-0 flex items-center lg:hidden">
+                <a href="${homeHref}" class="flex items-center gap-2.5 min-w-0">
+                    <img src="assets/images/3r-new-logo.png" alt="3R Automobile Logo" class="h-10 w-auto flex-shrink-0 object-contain">
+                    <div class="leading-tight min-w-0">
+                        <span class="block text-sm sm:text-base font-extrabold text-secondary tracking-tight truncate">3R AUTOMOBILE</span>
+                        <span class="block text-[9px] sm:text-[10px] font-bold text-primary tracking-wider uppercase truncate">Recycle Today &bull; Drive Green Tomorrow</span>
+                    </div>
                 </a>
             </div>
-            <!-- Desktop Menu -->
-            <nav class="hidden lg:flex space-x-6 font-medium text-gray-600 items-center text-sm">
+
+            <!-- Desktop Menu Links (Phone number removed from menu row) -->
+            <nav class="hidden lg:flex space-x-6 font-medium text-gray-700 items-center text-sm">
                 ${homeDesktopLink}
                 <!-- Service Areas Dropdown -->
                 <div class="relative" id="serviceAreasDropdown">
@@ -104,16 +183,19 @@
                 ${desktopLinks}
                 <button type="button" onclick="toggleModal('careersModal')" class="hover:text-primary transition font-medium cursor-pointer">Careers</button>
             </nav>
-            <!-- CTA / Contact & Mobile Toggle -->
+
+            <!-- Desktop Right CTA / Mobile Menu Toggle -->
             <div class="flex items-center gap-3">
-                <a href="tel:+919820089081" class="hidden md:inline-flex items-center text-secondary font-bold text-sm lg:text-base hover:text-primary transition">
-                    <i class="fa-solid fa-phone text-primary mr-1.5"></i>+91 98200 89081
+                <a href="${quoteHref}" class="hidden lg:inline-flex items-center gap-1.5 bg-accent hover:bg-amber-500 text-secondary font-extrabold text-xs px-5 py-2 rounded-full shadow-sm transition transform hover:-translate-y-0.5">
+                    <span>Get Scrap Quote</span>
+                    <i class="fa-solid fa-arrow-right text-[11px]"></i>
                 </a>
                 <button type="button" id="mobileMenuToggle" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg text-secondary hover:bg-gray-100 focus:outline-none transition">
                     <i class="fa-solid fa-bars text-xl" id="mobileMenuIcon"></i>
                 </button>
             </div>
         </div>
+
         <!-- Mobile Navigation Drawer -->
         <div id="mobileNavMenu" class="hidden lg:hidden bg-white border-t border-gray-100 px-4 pt-2 pb-4 space-y-1 shadow-lg max-h-[80vh] overflow-y-auto">
             ${homeMobileLink}
