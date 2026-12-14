@@ -89,6 +89,12 @@
             ctaLabel: 'Get Vasai Quote',
             ctaIcon: 'fa-solid fa-calculator',
             waText: 'Hello, I want to scrap my car in Vasai-Virar.'
+        },
+        'why-us': {
+            ctaHref: '#why-us-quote',
+            ctaLabel: 'Get Trusted Quote',
+            ctaIcon: 'fa-solid fa-shield-halved',
+            waText: 'Hello 3R Automobile, I want a transparent scrap quote for my vehicle.'
         }
     };
 
@@ -152,6 +158,7 @@
                     <h3 class="text-white font-bold text-sm mb-4 border-b border-gray-700 pb-2 inline-block">Dedicated Pages</h3>
                     <ul class="space-y-2.5 text-xs">
                         ${footerLink('/', 'Home — Scrap Car Buyer', 'index')}
+                        ${footerLink('/why-us', 'Why Choose 3R (Trust & Process)', 'why-us')}
                         ${footerLink('/car-scrapping-palghar', 'Car Scrapping in Palghar', 'car-scrapping-palghar')}
                         ${footerLink('/car-scrapping-documents-certificate-of-deposit', 'Documents & CoD Checklist', 'car-scrapping-documents-certificate-of-deposit')}
                         ${footerLink('/accidental-car-scrapping-towing', 'Accidental Car & Towing', 'accidental-car-scrapping-towing')}

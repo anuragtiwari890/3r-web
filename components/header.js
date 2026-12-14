@@ -25,7 +25,8 @@
         'car-scrapping-palghar': '#quote-palghar',
         'car-scrapping-panvel': '#panvel-form',
         'car-scrapping-thane': '#thane-form',
-        'car-scrapping-vasai-virar': '#vasai-form'
+        'car-scrapping-vasai-virar': '#vasai-form',
+        'why-us': '#why-us-quote'
     };
     const quoteHref = quoteTargets[pageSlug] || '/#quote-section';
 
@@ -43,6 +44,7 @@
     const isServiceAreaActive = serviceAreas.some((area) => area.slug === pageSlug);
 
     const navItems = [
+        { label: 'Why Us', href: '/why-us', slug: 'why-us', icon: '' },
         { label: 'Documents & CoD', href: '/car-scrapping-documents-certificate-of-deposit', slug: 'car-scrapping-documents-certificate-of-deposit', icon: '' },
         { label: 'Accidental Towing', href: '/accidental-car-scrapping-towing', slug: 'accidental-car-scrapping-towing', icon: '' },
         { label: 'Bulk Fleets', href: '/bulk-vehicle-scrapping', slug: 'bulk-vehicle-scrapping', icon: '' },
@@ -162,7 +164,7 @@
             </div>
 
             <!-- Desktop Menu Links (Phone number removed from menu row) -->
-            <nav class="hidden lg:flex space-x-6 font-medium text-gray-700 items-center text-sm">
+            <nav class="hidden lg:flex space-x-5 xl:space-x-6 font-medium text-gray-700 items-center text-sm whitespace-nowrap">
                 ${homeDesktopLink}
                 <!-- Service Areas Dropdown -->
                 <div class="relative" id="serviceAreasDropdown">
