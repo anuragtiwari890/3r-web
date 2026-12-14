@@ -142,47 +142,11 @@
     }
     </script>
 </head>
-<body class="font-sans antialiased text-gray-800 bg-gray-50 flex flex-col min-h-screen overflow-x-hidden">
+<body class="font-sans antialiased text-gray-800 bg-gray-50 flex flex-col min-h-screen overflow-x-clip">
 
-    <!-- Top Announcement Bar -->
-    <div class="bg-secondary text-white py-2 px-4 text-xs md:text-sm">
-        <div class="max-w-7xl mx-auto flex justify-between items-center">
-            <span class="flex items-center gap-2">
-                <i class="fa-solid fa-certificate text-accent"></i>
-                <span class="font-medium">MoRTH Authorized RVSF • Kude Facility, Palghar District</span>
-            </span>
-            <div class="flex items-center gap-4">
-                <a href="tel:+919820089081" class="hover:text-primary transition flex items-center gap-1 font-semibold">
-                    <i class="fa-solid fa-phone text-accent"></i> +91 98200 89081
-                </a>
-            </div>
-        </div>
-    </div>
-
-    <!-- Navigation Header -->
-    <header class="bg-white shadow-md sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-20">
-            <div class="flex items-center gap-3">
-                <a href="/" class="flex items-center">
-                    <img src="assets/images/3r-new-logo.png" alt="3R Automobile Logo" class="h-12 md:h-14 w-auto object-contain">
-                </a>
-            </div>
-            <nav class="hidden md:flex space-x-7 font-medium text-gray-600 items-center text-sm lg:text-base">
-                <a href="/" class="hover:text-primary transition">Home</a>
-                <a href="#facility-details" class="hover:text-primary transition">Kude Facility</a>
-                <a href="#pickup-areas" class="hover:text-primary transition">Pickup Areas</a>
-                <a href="#scrapping-steps" class="hover:text-primary transition">Steps</a>
-                <a href="#directions" class="hover:text-primary transition">Directions</a>
-                <a href="/car-scrapping-documents-certificate-of-deposit" class="hover:text-primary transition">Documents & CoD</a>
-                <a href="/accidental-car-scrapping-towing" class="hover:text-primary transition">Accidental & Towing</a>
-            </nav>
-            <div class="hidden md:flex items-center gap-3">
-                <a href="#quote-palghar" class="bg-primary hover:bg-green-700 text-white text-sm font-bold px-5 py-2.5 rounded-lg shadow-md transition transform hover:-translate-y-0.5">
-                    <i class="fa-solid fa-calculator mr-1.5"></i> Get Palghar Quote
-                </a>
-            </div>
-        </div>
-    </header>
+    <!-- Shared Header -->
+    <div id="site-header"></div>
+    <script src="components/header.js?v=4"></script>
 
     <!-- Hero Section -->
     <section class="relative bg-primary text-white py-16 lg:py-24 overflow-hidden">
@@ -576,70 +540,9 @@
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="bg-secondary text-gray-300 pt-14 pb-24 md:pb-8 border-t-[6px] border-primary">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid md:grid-cols-4 gap-8 mb-10 text-sm">
-                <div>
-                    <img src="assets/images/3r-new-logo.png" alt="3R Automobile Logo" class="h-12 w-auto mb-4 bg-white p-1 rounded">
-                    <p class="text-gray-400 text-xs leading-relaxed">
-                        MoRTH Authorized Registered Vehicle Scrapping Facility (RVSF). Safe, legal, and eco-friendly vehicle recycling across Maharashtra.
-                    </p>
-                </div>
-
-                <div>
-                    <h3 class="text-white font-bold mb-3 border-b border-gray-700 pb-1">Key Dedicated Pages</h3>
-                    <ul class="space-y-2 text-xs">
-                        <li><a href="/car-scrapping-palghar" class="text-primary font-bold">Car Scrapping in Palghar</a></li>
-                        <li><a href="/car-scrapping-documents-certificate-of-deposit" class="hover:text-primary transition">Documents & Certificate of Deposit</a></li>
-                        <li><a href="/accidental-car-scrapping-towing" class="hover:text-primary transition">Accidental Car Scrapping & Towing</a></li>
-                        <li><a href="/bulk-vehicle-scrapping" class="hover:text-primary transition">Bulk Fleet & Corporate Scrapping</a></li>
-                    </ul>
-                </div>
-
-                <div>
-                    <h3 class="text-white font-bold mb-3 border-b border-gray-700 pb-1">Coverage Hubs</h3>
-                    <ul class="space-y-2 text-xs">
-                        <li><a href="/car-scrapping-boisar" class="hover:text-primary transition">Car Scrapping in Boisar</a></li>
-                        <li><a href="/car-scrapping-vasai-virar" class="hover:text-primary transition">Car Scrapping in Vasai-Virar</a></li>
-                        <li><a href="/car-scrapping-dahisar-borivali" class="hover:text-primary transition">Car Scrapping in Dahisar-Borivali</a></li>
-                        <li><a href="/car-scrapping-thane" class="hover:text-primary transition">Car Scrapping in Thane</a></li>
-                    </ul>
-                </div>
-
-                <div>
-                    <h3 class="text-white font-bold mb-3 border-b border-gray-700 pb-1">Facility Contact</h3>
-                    <p class="text-xs text-gray-400 mb-2">
-                        <strong class="text-white">Plant Address:</strong> Kude Facility, Manor-Palghar Highway, Palghar - 401404
-                    </p>
-                    <p class="text-xs text-gray-400 mb-2">
-                        <strong class="text-white">Phone:</strong> <a href="tel:+919820089081" class="text-primary font-bold">+91 98200 89081</a>
-                    </p>
-                    <p class="text-xs text-gray-400">
-                        <strong class="text-white">Email:</strong> info@3rautomobile.com
-                    </p>
-                </div>
-            </div>
-
-            <div class="border-t border-gray-700 pt-6 flex flex-col md:flex-row justify-between items-center text-xs text-gray-400">
-                <p>&copy; 2026 3R Automobile. All rights reserved.</p>
-                <p>MoRTH Registered Vehicle Scrapping Facility (RVSF) • Maharashtra</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Mobile Sticky Action Bar -->
-    <div class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-t border-gray-200 px-3 py-2.5 shadow-lg flex items-center gap-2">
-        <a href="tel:+919820089081" class="w-11 h-11 flex items-center justify-center bg-secondary text-white rounded-xl">
-            <i class="fa-solid fa-phone text-accent"></i>
-        </a>
-        <a href="https://wa.me/919820089081?text=Hello%203R%20Automobile%2C%20I%20want%20to%20scrap%20my%20vehicle%20in%20Palghar." target="_blank" rel="noopener noreferrer" class="w-11 h-11 flex items-center justify-center bg-[#25D366] text-white rounded-xl">
-            <i class="fa-brands fa-whatsapp text-xl"></i>
-        </a>
-        <a href="#quote-palghar" class="flex-1 h-11 flex items-center justify-center gap-1.5 bg-primary text-white font-bold text-xs rounded-xl shadow">
-            <i class="fa-solid fa-calculator text-accent"></i> Get Palghar Quote
-        </a>
-    </div>
+    <!-- Shared Footer & Careers Modal -->
+    <div id="site-footer"></div>
+    <script src="components/footer.js?v=4"></script>
 
     <!-- Scripts -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
