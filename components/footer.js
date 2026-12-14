@@ -139,11 +139,11 @@
                 <!-- Company Info -->
                 <div data-aos="fade-up" data-aos-delay="100">
                     <p class="mb-2 font-bold italic text-white text-base">"Recycle Today Drive Green Tomorrow"</p>
-                    <p class="mb-5 text-xs text-gray-400 leading-relaxed">3R Automobile is a Government Authorized Registered Vehicle Scrapping Facility certified by Ministry of Road Transport & Highways (MoRTH).</p>
+                    <p class="mb-5 text-xs text-gray-400 leading-relaxed">3R Automobile is Maharashtra's trusted scrap car buyer and MoRTH Government Authorized Registered Vehicle Scrapping Facility (RVSF) for cars, bikes, trucks, and fleets.</p>
                     <div class="flex space-x-3">
-                        <a href="#" aria-label="Facebook" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-gray-300 hover:bg-primary hover:text-white transition duration-300 text-xs"><i class="fa-brands fa-facebook-f"></i></a>
-                        <a href="#" aria-label="Instagram" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-gray-300 hover:bg-primary hover:text-white transition duration-300 text-xs"><i class="fa-brands fa-instagram"></i></a>
-                        <a href="#" aria-label="Twitter" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-gray-300 hover:bg-primary hover:text-white transition duration-300 text-xs"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="tel:+919820089081" aria-label="Call 3R Automobile" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-gray-300 hover:bg-primary hover:text-white transition duration-300 text-xs"><i class="fa-solid fa-phone"></i></a>
+                        <a href="https://wa.me/919820089081?text=Hello%2C%20I%20want%20to%20sell%20my%20scrap%20vehicle." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp 3R Automobile" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-gray-300 hover:bg-[#25D366] hover:text-white transition duration-300 text-xs"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="mailto:info@3rautomobile.com" aria-label="Email 3R Automobile" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-gray-300 hover:bg-primary hover:text-white transition duration-300 text-xs"><i class="fa-solid fa-envelope"></i></a>
                     </div>
                 </div>
 
@@ -151,6 +151,7 @@
                 <div data-aos="fade-up" data-aos-delay="200">
                     <h3 class="text-white font-bold text-sm mb-4 border-b border-gray-700 pb-2 inline-block">Dedicated Pages</h3>
                     <ul class="space-y-2.5 text-xs">
+                        ${footerLink('/', 'Home — Scrap Car Buyer', 'index')}
                         ${footerLink('/car-scrapping-palghar', 'Car Scrapping in Palghar', 'car-scrapping-palghar')}
                         ${footerLink('/car-scrapping-documents-certificate-of-deposit', 'Documents & CoD Checklist', 'car-scrapping-documents-certificate-of-deposit')}
                         ${footerLink('/accidental-car-scrapping-towing', 'Accidental Car & Towing', 'accidental-car-scrapping-towing')}

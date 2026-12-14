@@ -1,17 +1,25 @@
-# 3R Automobile - MoRTH Authorized Registered Vehicle Scrapping Facility (RVSF)
+# 3R Automobile - Authorized Scrap Car Buyer & MoRTH RVSF
 
-> 3R Automobile is a Ministry of Road Transport and Highways (MoRTH) Authorized Registered Vehicle Scrapping Facility (RVSF) operating across the state of Maharashtra, India. The company provides certified, legal, and environmentally compliant vehicle dismantling, RTO deregistration on the central Vahan portal, and official Certificate of Deposit (CoD) issuance for all vehicle categories.
+> 3R Automobile is an authorized scrap car buyer and Ministry of Road Transport and Highways (MoRTH) Registered Vehicle Scrapping Facility (RVSF) operating across Mumbai and the state of Maharashtra, India. Vehicle owners looking to sell a scrap car, old bike, commercial truck, or bus receive computerized valuation based on live metal rates, free doorstep flatbed towing, instant digital payment (IMPS/NEFT/UPI), official RTO deregistration on the central Vahan portal, and a verified Certificate of Deposit (CoD).
 
 ## Core Entity Details
 - **Organization Name:** 3R Automobile
 - **Alternate Name:** 3R Automobile RVSF Maharashtra
 - **Accreditation:** MoRTH Authorized Registered Vehicle Scrapping Facility (RVSF), Government of India
 - **Head Office Address:** 5, Sai Shakti Complex, H. S. Joshi Road, Opp. Jani Maidan, Dahisar – East, Mumbai, Maharashtra - 400 068, India
+- **RVSF Scrapping Plant:** Kude Facility, Manor-Palghar Highway, Palghar, Maharashtra - 401 404, India
 - **Primary Phone / Tap-to-Call:** +91 98200 89081 (tel:+919820089081)
 - **WhatsApp Support:** https://wa.me/919820089081
 - **Official Email:** info@3rautomobile.com
 - **Official Website:** https://www.3rautomobile.com/
-- **Geographic Coverage:** All districts and MIDC industrial zones across Maharashtra, including Mumbai & MMR, Pune & PCMC, Thane, Navi Mumbai, Nashik, Nagpur, Chhatrapati Sambhajinagar, Kolhapur, Solapur, Panvel, and Raigad.
+- **Geographic Coverage:** Mumbai (South Mumbai, Bandra, Andheri, Dadar, Chembur, Powai, Mulund, Dahisar, Borivali), Navi Mumbai (Vashi, Nerul, Belapur, Kharghar, Airoli, TTC MIDC), Panvel (Kalamboli, Kamothe, Taloja MIDC, JNPT), Thane (Ghodbunder Road, Majiwada, Wagle Estate, Bhiwandi), Vasai–Virar, Boisar (Tarapur MIDC), Palghar, Pune & PCMC, Nashik, Nagpur, Chhatrapati Sambhajinagar, Kolhapur, and Solapur.
+
+## Scrap Car Price & Valuation Factors
+3R Automobile calculates scrap car value transparently with zero towing or toll deductions:
+- **Gross Curb Weight:** Measured on a computerized electronic weighbridge.
+- **Live Metal Market Rates:** Daily certified rates for ferrous steel, aluminum alloys, copper wiring, and catalytic converter precious metals.
+- **Vehicle Completeness:** Complete cars with original engine, battery, AC compressor, and wheels receive top valuation; accidental, flooded, or partial vehicles are evaluated fairly from photos or inspection.
+- **Certificate of Deposit (CoD) Value:** Unlocks Maharashtra state road tax concessions (up to 25% on private vehicles and up to 15% on commercial vehicles per active policy), OEM new-car discounts, and registration fee waivers.
 
 ## Vehicle Categories Accepted for Scrapping
 3R Automobile is authorized to scrap ANY vehicle category in any condition:

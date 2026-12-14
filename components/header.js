@@ -96,7 +96,7 @@
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 grid grid-cols-3 items-center gap-4">
                 <!-- Left: Emblem of India + Ministry of Road Transport & Highways -->
                 <div class="flex items-center gap-3 justify-start">
-                    <img src="assets/images/emblem-of-India.svg" alt="Emblem of India" class="h-12 w-auto flex-shrink-0 object-contain">
+                    <img src="/assets/images/emblem-of-India.svg" alt="Emblem of India" width="48" height="48" class="h-12 w-auto flex-shrink-0 object-contain">
                     <div class="leading-tight">
                         <span class="block text-[11px] font-extrabold tracking-wide text-secondary uppercase">Ministry of Road Transport &amp; Highways</span>
                         <span class="block text-[11px] font-semibold text-gray-700 mt-0.5">Government of India</span>
@@ -107,7 +107,7 @@
                 <!-- Center: 3R Automobile Brand Logo -->
                 <div class="flex items-center justify-center">
                     <a href="${homeHref}" class="flex items-center gap-3">
-                        <img src="assets/images/3r-new-logo.png" alt="3R Automobile Logo" class="h-12 w-auto object-contain">
+                        <img src="/assets/images/3r-new-logo.png" alt="3R Automobile Scrap Car Buyer &amp; RVSF Logo" width="48" height="48" class="h-12 w-auto object-contain">
                         <div class="text-left leading-tight">
                             <span class="block text-xl font-extrabold text-secondary tracking-tight">3R AUTOMOBILE</span>
                             <span class="block text-[10px] font-bold text-gray-600 tracking-wider uppercase">Registered Vehicle Scrapping Facility (RVSF)</span>
@@ -128,7 +128,7 @@
                         </span>
                     </a>
                     <span class="h-8 w-px bg-gray-200"></span>
-                    <a href="https://wa.me/919820089081?text=Hello%2C%20I%20am%20interested%20in%20scrapping%20my%20vehicle." target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 group">
+                    <a href="https://wa.me/919820089081?text=Hello%2C%20I%20want%20to%20sell%20my%20scrap%20car%20and%20get%20a%20quote." target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 group">
                         <span class="w-9 h-9 rounded-full border border-green-200 bg-green-50 flex items-center justify-center text-[#25D366] group-hover:bg-[#25D366] group-hover:text-white transition">
                             <i class="fa-brands fa-whatsapp text-base"></i>
                         </span>
@@ -153,7 +153,7 @@
             <!-- Mobile Brand Logo + Tagline (Compact & Uncrowded) -->
             <div class="flex-shrink min-w-0 flex items-center lg:hidden">
                 <a href="${homeHref}" class="flex items-center gap-2.5 min-w-0">
-                    <img src="assets/images/3r-new-logo.png" alt="3R Automobile Logo" class="h-10 w-auto flex-shrink-0 object-contain">
+                    <img src="/assets/images/3r-new-logo.png" alt="3R Automobile Scrap Car Buyer Logo" width="40" height="40" class="h-10 w-auto flex-shrink-0 object-contain">
                     <div class="leading-tight min-w-0">
                         <span class="block text-sm sm:text-base font-extrabold text-secondary tracking-tight truncate">3R AUTOMOBILE</span>
                         <span class="block text-[9px] sm:text-[10px] font-bold text-primary tracking-wider uppercase truncate">Recycle Today &bull; Drive Green Tomorrow</span>
